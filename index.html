@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Countdown Timer</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Interactive Countdown Timer</h1>
+
+    <!-- Timer Input Section -->
+    <div class="timer-input">
+      <input type="text" id="titleInput" placeholder="Event Name" maxlength="30">
+      <input type="datetime-local" id="datetimeInput">
+      <button id="addTimerBtn">Add Countdown</button>
+    </div>
+
+    <!-- Timers Display Section -->
+    <div id="timersContainer"></div>
+  </div>
+
+  <audio id="alertSound" src="https://www.soundjay.com/button/beep-07.wav" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

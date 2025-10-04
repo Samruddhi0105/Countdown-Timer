@@ -1,0 +1,135 @@
+:root {
+  --bg: #0f1724;
+  --card: #1e293b;
+  --accent: #0ea5e9;
+  --text: #e2e8f0;
+  --highlight: #facc15;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f1724, #1e293b);
+  color: var(--text);
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 600px;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--highlight);
+}
+
+.timer-input {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+}
+
+.timer-input input, .timer-input button {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  font-size: 14px;
+}
+
+#titleInput {
+  flex: 1 1 40%;
+}
+
+#datetimeInput {
+  flex: 1 1 40%;
+}
+
+#addTimerBtn {
+  flex: 1 1 15%;
+  background-color: var(--accent);
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#addTimerBtn:hover {
+  background-color: var(--highlight);
+}
+
+.timer-card {
+  background: var(--card);
+  border-radius: 12px;
+  padding: 20px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+  animation: fadeIn 0.6s ease;
+}
+
+.timer-card h2 {
+  color: var(--highlight);
+  font-size: 18px;
+  text-align: center;
+}
+
+.timer-display {
+  display: flex;
+  justify-content: space-around;
+  font-size: 20px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.timer-display div {
+  text-align: center;
+  flex: 1 1 22%;
+  background: rgba(255,255,255,0.05);
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.timer-display div span {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+}
+
+.delete-btn {
+  align-self: center;
+  background: var(--highlight);
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+.delete-btn:hover {
+  background: var(--accent);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(-20px);}
+  to { opacity: 1; transform: translateY(0);}
+}
+
+@media (max-width: 500px){
+  .timer-display div { flex: 1 1 45%; font-size: 16px; }
+}
